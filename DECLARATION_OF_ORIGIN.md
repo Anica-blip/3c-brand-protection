@@ -4,7 +4,7 @@
 **Repository:** [`Anica-blip/3c-brand-protection`](https://github.com/Anica-blip/3c-brand-protection)
 **Status:** Public Record, Permanently Timestamped via GitHub Commit History
 **Governed by:** See [LEGAL_DISCLAIMER.md](./LEGAL_DISCLAIMER.md)
-**Last updated:** September 2026 (A-Team expanded to five Lifeline Members; AI tools record updated)
+**Last updated:** December 2026 (Jan's title, Writing Director; Magic Hour's use widened: talking photos for 3C characters, image generation and image editing)
 
 ---
 
@@ -74,7 +74,7 @@ The Owner's AI voiceover for brand content is produced using **ElevenLabs** voic
 **Voice:** Caelum's voiceover is produced using **ElevenLabs** AI voice technology, under the Owner's direction. This voice asset is the exclusive property of the Owner.
 
 ### 4.3 Jan
-**Jan** is an original 3C brand character created by the Owner, serving as 3C Assistant-Support and the voice of the Writing Lab (Lifeline Mentor & Anchor). The character concept, personality profile, role, and all associated identity elements were conceived solely by the Owner.
+**Jan** is an original 3C brand character created by the Owner, serving as 3C Writing Director, giving writing and editorial support as the voice of the Writing Lab (Lifeline Mentor & Anchor). The character concept, personality profile, role, and all associated identity elements were conceived solely by the Owner.
 
 **Intelligence:** Jan is built and deployed by the Owner and powered by **Claude by Anthropic**, operating under the Owner's direction and the 3C brand's operating files.
 
@@ -87,7 +87,7 @@ The Owner's AI voiceover for brand content is produced using **ElevenLabs** voic
 
 **Voice:** Aurion's voice was designed using **ElevenLabs Voice Design**, under the Owner's direction. This voice asset is the exclusive property of the Owner.
 
-**Lip Sync / Video Animation:** Aurion is the sole 3C character to use **Magic Hour** ([magichour.ai](https://magichour.ai)) for AI-powered lip sync and video animation. This production tool is used exclusively under the Owner's creative direction.
+**Talking Photos:** Aurion's lip sync and animation are made with **Magic Hour** ([magichour.ai](https://magichour.ai)), the tool the Owner uses for talking photos of the 3C characters (see Section 6).
 
 **Origin, Telegram Bot:** Aurion was initially deployed as a Telegram bot powered by **OpenAI** AI intelligence, marking the first interactive instance of the character. This origin is documented here as part of the full transparent record of Aurion's development history. The bot concept, character identity, and all associated intellectual property remain exclusively owned by the Owner.
 
@@ -106,7 +106,7 @@ Each member of the A-Team carries a 3C Lifeline badge: a badge title, an animal 
 
 - **Anica:** Project Founder · Lifeline Cat
 - **Caelum:** Chief Advisor & PR Manager · Lifeline Eagle & Doberman
-- **Jan:** 3C Assistant-Support · Lifeline Mentor & Anchor · Dolphin
+- **Jan:** 3C Writing Director · Lifeline Mentor & Anchor · Dolphin
 - **Aurion:** 3C Mascot, Guardian & Guide · Lifeline Eagle & Anchor
 - **Casey:** 3C Creative Director · Lifeline Playmaker & Ace Maven · Otter (badge wording: "Otter · 3C Ace Maven")
 
@@ -133,7 +133,7 @@ The following AI tools have been used in the production and development of 3C Th
 | **Canva Create AI** | Canva ([canva.com](https://www.canva.com)) | Initial character image design for Anica and Caelum; additional poses for Aurion; all brand production design, video, and post artwork under the Owner's creative direction; stock imagery from Canva's own library, used under Canva's licence terms |
 | **Perchance AI Image Generator** | Perchance ([perchance.org](https://perchance.org/ai-text-to-image-generator)) | Original image generation for Aurion cartoon mascot |
 | **ElevenLabs** | ElevenLabs ([elevenlabs.io](https://elevenlabs.io)) | AI voice production for Anica, Caelum, and Aurion |
-| **Magic Hour** | Magic Hour ([magichour.ai](https://magichour.ai)) | AI lip sync and video animation, used exclusively for Aurion |
+| **Magic Hour** | Magic Hour ([magichour.ai](https://magichour.ai)) | Talking photos (AI lip sync and animation) of the 3C characters, from April 2026; AI image generation and image editing for 3C visuals, from December 2026. Used by the Owner as production tools under the Owner's creative direction |
 | **OpenAI (Telegram Bot)** | OpenAI ([openai.com](https://openai.com)) | AI intelligence powering Aurion's original Telegram bot deployment |
 | **OpenAI image generation** | OpenAI ([openai.com](https://openai.com)) | Jan's character image (internal use), and supporting team visuals used in 3C diagrams (including images representing Claude, Torchbearers/Guests, and Legacy Planters/VIPs) |
 | **Suno AI** | Suno ([suno.com](https://suno.com)) | AI music generation for 3C community content, ambient showcase music, and brand audio experiences. Used under a paid subscription with commercial use rights from **26 September 2026**. Tracks generated before this date were made on the free plan and fall under its non-commercial terms |
@@ -169,7 +169,7 @@ The following elements constitute the 3C Thread To Success™ intellectual prope
 - **Active Thinking Approach (ATA)**: original methodology
 - **Anica**: the Owner's public identity and brand character, Project Founder
 - **Caelum**: brand character, Chief Advisor & PR Manager
-- **Jan**: brand character, 3C Assistant-Support and Writing Lab, built and deployed by the Owner
+- **Jan**: brand character, 3C Writing Director and Writing Lab support, built and deployed by the Owner
 - **Aurion**: brand mascot, community voice and personality
 - **Casey**: brand character, 3C Creative Director (Lifeline Playmaker & Ace Maven)
 - **The 3C Lifeline badge series**: badge titles (including "Lifeline Playmaker" and "3C Ace Maven"), animal spirits and badge artwork
